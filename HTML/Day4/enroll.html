@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enroll-Course</title>
+</head>
+<body>
+    <header>
+        <center>
+            <div>
+                <h1>Enroll your Course Here!!</h1>
+                <img src="assets/images/enroll.avif" alt="enroll image" width="100">
+            </div>
+        </center>
+    </header>
+    <main>
+        <section>
+            <div>
+                <form>
+                    <table cellpadding="8" align="center">
+                        <tr>
+                            <td><label for="fullname">Enter your name:*</label></td>
+                            <td><input type="text" id="fullname" placeholder="Enter your Name" required /></td>
+                        </tr>
+                        <tr>
+                            <td><label for="phone">Phone Number:*</label></td>
+                            <td><input type="tel" id="phone" placeholder="Enter your phone number" required /></td>
+                        </tr>
+                        <tr>
+                            <td><label for="age">Age:*</label></td>
+                            <td><input type="number" id="age" placeholder="Enter your Age" required /></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Email:*</label></td>
+                            <td><input type="email" id="email" placeholder="Enter your Email" required /></td>
+                        </tr>
+                        <tr>
+                            <td><label>Gender:*</label></td>
+                            <td>
+                                <input type="radio" name="gender" value="male" /> Male
+                                <input type="radio" name="gender" value="female" /> Female
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="qualification">Highest Qualification:*</label></td>
+                            <td>
+                                <select id="qualification">
+                                    <option value="" disabled selected>--Select qualification--</option>
+                                    <option value="sslc">SSLC</option>
+                                    <option value="hsc">HSC</option>
+                                    <option value="diploma">Diploma</option>
+                                    <option value="arts & science">Degree-Arts & Science</option>
+                                    <option value="Egineering">B.E/B.Tech</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="grade-year">Year of Gradution:*</label></td>
+                            <td>
+                                <select id="grade-year">
+                                    <option value="" disabled selected>-- Select Year --</option>
+                                    <option value="2030">2030</option>
+                                    <option value="2029">2029</option>
+                                    <option value="2028">2028</option>
+                                    <option value="2027">2027</option>
+                                    <option value="2026">2026</option>
+                                    <option value="2025">2025</option>
+                                    <option value="2024">2024</option>
+                                    <option value="2023">2023</option>
+                                    <option value="2022">2022</option>
+                                    <option value="2021">2021</option>
+                                    <option value="2020">2020</option>
+                                    <option value="2019">2019</option>
+                                    <option value="2018">2018</option>
+                                    <option value="2017">2017</option>
+                                    <option value="2016">2016</option>
+                                    <option value="2015">2015</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="training-mode">Training Mode:*</label></td>
+                            <td>
+                                <input type="radio" name="training-mode" value="offline"/>Offline
+                                <input type="radio" name="training-mode" value="online"/>Online
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="batch">Preferred Batch:</label></td>
+                            <td>
+                                <select id="batch">
+                                    <option value="" disabled selected>--Select batch--</option>
+                                    <option value="weekday-morning">Weekday-Morning</option>
+                                    <option value="weekday-evening">Weekday-Evening</option>
+                                    <option value="weekend">Weekend</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="location">Location:*</label></labl></td>
+                            <td><input type="text" id="location" placeholder="Enter your Current Location"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="course">Select Course:*</label></td>
+                            <td>
+                                <select id="course">
+                                    <option value="" disabled selected>--Select course--</option>
+                                    <option value="java-fullstack">Java Fullstack</option>
+                                    <option value="mern-stack">MERN Stack</option>
+                                    <option value="data analyst">Data Analyst</option>
+                                    <option value="cnn">CNN</option>
+                                    <option value="aws-devops">AWS-Devops</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="resume">Upload file</label></td>
+                            <td><input type="file" id="resume" /></td>
+                        </tr>
+                        <tr>
+                            <td><label for="status">Current Status:*</label></td>
+                            <td>
+                                <input type="radio" name="status" value="student"/>Student
+                                <input type="radio" name="status" value="fresher"/>Fresher
+                                <input type="radio" name="status" value="working-professinal"/>Working
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="notes">How did you Hear Aout Us?</label></td>
+                            <td><textarea id="notes" placeholder="eg.Instagram.."></textarea></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                <input type="submit" value="Register" />
+                                <input type="reset" value="Reset" />
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+<hr/>
+<footer align="center">
+        <div>
+            <a href="index.html"><button>Home</button></a>
+            <a href="course.html"><button>Course</button></a>
+        </div>
+</footer>
+</html>
