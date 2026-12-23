@@ -1,0 +1,23 @@
+div{
+    background-color: cadetblue;
+    margin: 50px;
+    padding: 20px;
+    border: solid 5px;
+    align-items: center;
+}
+
+button{
+    background-color: chartreuse;
+    padding: 15px;
+    margin: 15px;
+}
+
+h1{
+    font-size: 60px;
+    color: brown;
+}
+
+h2{
+    font-size: 20px;
+    color: darkblue;
+}
